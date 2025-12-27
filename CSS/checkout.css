@@ -1,0 +1,10 @@
+.narucivanje {
+	display: flex;
+	flex-direction: column;
+}
+.narucivanje div {
+	width: 150px;
+}
+.narucivanje div {
+	margin-top: 25px;
+}

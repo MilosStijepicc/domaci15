@@ -1,0 +1,60 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.narucivanje {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	height: 100vh;
+}
+.narucivanje div {
+	padding: 10px;
+}
+.pejment {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+}
+.gradovi {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 200px;
+	border: 1px solid black;
+}
+
+@media only screen and (min-width: 641px) and (max-width: 1023px) {
+	.narucivanje {
+		width: 80%;
+		background-color: #f0f0f0;
+		padding: 20px;
+		border-radius: 10px;
+	}
+	.narucivanje div {
+		width: 100%;
+		max-width: 300px;
+	}
+	.pejment {
+		justify-content: flex-start;
+	}
+	.gradovi {
+		width: 100%;
+		max-width: 250px;
+	}
+}
+
+@media only screen and (max-width: 640px) {
+	.narucivanje {
+		width: 100%;
+		background-color: lightblue;
+		padding: 10px;
+	}
+	.pejment {
+		flex-direction: column;
+	}
+}

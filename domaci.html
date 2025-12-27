@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="CSS/domaci.css" />
+	</head>
+
+	<body>
+		<form class="narucivanje">
+			<div>
+				<label for="ime">Ime:</label> <br>
+				<input id="ime" type="text" placeholder="Unesite vase ime" required />
+			</div>
+
+			<div>
+				<label for="adresa">Adresa:</label> <br>
+				<input
+					id="adresa"
+					type="text"
+					placeholder="Unesite vasu adresu"
+					required
+				/>
+			</div>
+			<div>
+				<label for="mejl">Email:</label> <br>
+				<input
+					id="mejl"
+					type="email"
+					placeholder="Unesite vas email"
+					required
+				/>
+			</div>
+
+			<div>
+                <label> Odaberite grad:
+				<select class="gradovi" name="" id="" required>
+					<option disabled selected>Izaberite grad</option>
+					<option value="">Beograd</option>
+					<option value="">Novi Sad</option>
+					<option value="">Subotica</option>
+				</select>
+            </div >
+
+            <label>Odaberite nacin placanja:</label>
+            <div class="pejment"><input type="radio" id="kreditna" name="placanje"> <label for="kreditna">Kreditna kartica</label> </div>
+            <div class="pejment"> <input type="radio" id="kes" name="placanje"> <label for="kes">Pouzecem</label> </div>
+
+
+			<div>
+				<input id="mejlsubskripcija" type="checkbox" />
+				<label for="mejlsubskripcija"
+					>Da li zelite da primate mejlove sa nasim ponudama?</label>
+            </div>
+            <div>
+                
+                <input type="submit" value="Posalji" />
+            </div>
+                
+		</form>
+	</body>
+</html>
